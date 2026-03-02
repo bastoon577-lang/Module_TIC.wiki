@@ -2,6 +2,7 @@
 Table des matières
  1. [Configuration du Module TIC](https://github.com/bastoon577-lang/Module-TIC-SOFTWARE/wiki/Configuration-et-utilisation-du-Module-TIC#configuration-du-module-tic)
  2. [Utilisation du Module TIC](https://github.com/bastoon577-lang/Module-TIC-SOFTWARE/wiki/Configuration-et-utilisation-du-Module-TIC#utilisation-du-module-tic)
+ 3. [Retour en configuration par défaut](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC#retour-en-configuration-par-d%C3%A9faut)
 *******
 
 La LED intégrée de l'ESP01 reflète l'état de configuration du Module TIC :
