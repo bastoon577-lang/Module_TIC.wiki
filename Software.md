@@ -14,3 +14,5 @@ Le flashage de l'ESP01 peut être effectué en utilisant un [USB to TTL CH340G C
 Brancher l'adaptateur munie de l'ESP01, puis téléverser via l'IDE Arduino.
 
 <img width="651" height="737" alt="FLASH" src="https://github.com/user-attachments/assets/473dc032-417a-44c3-8c5a-482ae236f908" />
+
+ ###### Auteur : *Sébastien DALIGAULT*. 
