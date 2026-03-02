@@ -11,9 +11,9 @@ Il est tout d'abord nécessaire de :
  3. Ouvrir un navigateur Web en utilisant l'url <b>192.168.4.1:80</b>.
  4. Effectuer la configuration pas à pas.
 
-En fonction du [contexte réseau que vous souhaitez adopter](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic), effectuer la configuration pas à pas.
+En fonction du [contexte réseau que vous souhaitez adopter](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic), effectuer la configuration pas à pas exposée par l'application WEB du Module TIC.
 
-<img width="1346" height="353" alt="CONFIGURATION" src="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" />
+<img width="1346" height="323" alt="CONFIGURATION" src="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" />
 
 
 ## Utilisation du Module TIC
