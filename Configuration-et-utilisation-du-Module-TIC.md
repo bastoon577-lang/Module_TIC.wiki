@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/91f561cf-4364-4eaf-bc3b-9f14595d41f4
 ## Retour en configuration par défaut
 
 Un retour en configuration par défaut est possible à tout moment, par:
-* Un appuis long sur le bouton physique RESET de l'équipement.
-* Un appuis sur le bouton via l'interface WEB.
+* Un appuis long sur le bouton physique **RESET** de l'équipement.
+* Un appuis sur le bouton **Retour usine** de l'interface WEB.
 
  ###### Auteur : *Sébastien DALIGAULT*. 
