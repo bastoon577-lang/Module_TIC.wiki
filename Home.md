@@ -16,8 +16,9 @@ Le bornier TIC pour Télé-Information Client, tels que les compteurs Linky, son
 
 ## Comment fonctionne le Module TIC ?
 Le Module TIC est construit autour d'un ESP01 munie d'un [ESP-8266](https://fr.wikipedia.org/wiki/ESP8266), et permet:
- * Offrir une interface WEB permettant l'observation des données TIC en temps réel.
- * Offrir les données TIC à tous types d'équipements souhaitant les exploiter au travers d'un mécanisme WebSocket.
+ * D'offrir une interface WEB permettant l'observation des données TIC en temps réel.
+ * D'offrir les données TIC à tous types d'équipements souhaitant les exploiter au travers d'un mécanisme WebSocket.
+
 Pour fonctionner, le Module TIC doit être un équipement complet regroupant:
  * Une partie software (vous y êtes).
  * Une partie [hardware](https://github.com/bastoon577-lang/Module_TIC-HARDWARE/wiki).
