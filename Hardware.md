@@ -11,4 +11,4 @@ Le Module TIC est munie de 2 borniers 2 points permettant un raccordement :
  1. Sur une source 230Vac.
  2. Sur le bornier TIC du compteur Linky.
 
- ###### Auteur : *Sébastien DALIGAULT*. 
+#### Auteur : *Sébastien DALIGAULT*. 
