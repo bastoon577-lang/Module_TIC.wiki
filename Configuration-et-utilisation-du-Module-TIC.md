@@ -20,4 +20,6 @@ Le Module TIC est maintenant prêt à être utilisé; vous pouvez:
  1. Consulter les données TIC au travers de l'interface WEB offert par le Module TIC.
  2. Consulter les données TIC au travers d'un service [WebSockets Client](https://github.com/bastoon577-lang/websocket-client).
 
+https://github.com/user-attachments/assets/91f561cf-4364-4eaf-bc3b-9f14595d41f4
+
  ###### Auteur : *Sébastien DALIGAULT*. 
