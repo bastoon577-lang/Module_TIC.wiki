@@ -10,7 +10,7 @@ La LED intégrée de l'ESP01 reflète l'état de configuration du Module TIC :
 * Clignotement lent indique que l'équipement est configuré.
 
 
-## Configuration du Module TIC (Clignotement rapide de la LED)
+## Configuration du Module TIC
 Il est tout d'abord nécessaire de :
  1. Se connecter au hotspot Wifi <b>ModuleTIC</b> avec le mot de passe <b>ModuleTIC</b>.
  2. Ouvrir un navigateur Web en utilisant l'url <b>192.168.4.1:80</b>.
@@ -21,7 +21,7 @@ En fonction du [contexte réseau que vous souhaitez adopter](https://github.com/
 <img width="1346" height="323" alt="CONFIGURATION" src="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" />
 
 
-## Utilisation du Module TIC (Clignotement lent de la LED)
+## Utilisation du Module TIC
 Le Module TIC est maintenant prêt à être utilisé; vous pouvez:
  1. Consulter les données TIC au travers de l'interface WEB offert par le Module TIC.
  2. Consulter les données TIC au travers d'un service [WebSockets Client](https://github.com/bastoon577-lang/websocket-client).
