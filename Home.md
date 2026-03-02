@@ -19,8 +19,8 @@ Le Module TIC est construit autour d'un ESP01 munie d'un [ESP-8266](https://fr.w
  * D'offrir les données TIC à tous types d'équipements souhaitant les exploiter au travers d'un mécanisme WebSocket.
 
 Pour fonctionner, le Module TIC doit être un équipement complet regroupant:
- * Une partie software (vous y êtes).
- * Une partie [hardware](https://github.com/bastoon577-lang/Module_TIC-HARDWARE/wiki).
+ * Une partie [software](https://github.com/bastoon577-lang/Module_TIC/wiki/Software).
+ * Une partie [hardware](https://github.com/bastoon577-lang/Module_TIC/wiki/Hardware).
 
 ## Utilisation générale du Module TIC
 Le Module TIC possède 2 modes de fonctionnements sur le réseau WIFI :
