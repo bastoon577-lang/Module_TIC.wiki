@@ -23,6 +23,7 @@ Pour fonctionner, le Module TIC doit être un équipement complet regroupant:
  * Une partie [software](https://github.com/bastoon577-lang/Module_TIC/wiki/Software).
  * Une partie [hardware](https://github.com/bastoon577-lang/Module_TIC/wiki/Hardware).
 
+Conçu pour une intégration sur rail DIN dans le tableau électrique de l'habitat, le Module TIC doit être connecté au bornier TIC du compteur Linky et à une source d'alimentation 230Vac.
 
 <img width="669" height="343" alt="ns_attach_image_26281648286223959" src="https://github.com/user-attachments/assets/45fe7666-8c64-4c39-b018-55b545891785" />
 
