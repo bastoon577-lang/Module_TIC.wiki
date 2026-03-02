@@ -4,9 +4,9 @@ sur un réseau TCP/IP au travers du WIFI.
 
 *******
 Table des matières
- 1. [Qu'est-ce que le bornier TIC Linky ?](https://github.com/bastoon577-lang/Module-TIC-SOFTWARE/wiki#quest-ce-que-le-bornier-tic-linky-)
- 2. [Comment fonctionne le Module TIC ?](https://github.com/bastoon577-lang/Module-TIC-SOFTWARE/wiki#comment-fonctionne-le-module-tic-)
- 3. [Utilisation générale du Module TIC](https://github.com/bastoon577-lang/Module-TIC-SOFTWARE/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic)
+ 1. [Qu'est-ce que le bornier TIC Linky ?](https://github.com/bastoon577-lang/Module_TIC/wiki#quest-ce-que-le-bornier-tic-linky-)
+ 2. [Comment fonctionne le Module TIC ?](https://github.com/bastoon577-lang/Module_TIC/wiki#comment-fonctionne-le-module-tic-)
+ 3. [Utilisation générale du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic)
 *******
 
 ## Qu'est-ce que le bornier TIC Linky ?
@@ -20,7 +20,7 @@ Le Module TIC est construit autour d'un ESP01 munie d'un [ESP-8266](https://fr.w
  * Offrir les données TIC à tous types d'équipements souhaitant les exploiter au travers d'un mécanisme WebSocket.
 Pour fonctionner, le Module TIC doit être un équipement complet regroupant:
  * Une partie software (vous y êtes).
- * Une partie [hardware](https://github.com/bastoon577-lang/Module-TIC-HARDWARE/wiki).
+ * Une partie [hardware](https://github.com/bastoon577-lang/Module_TIC-HARDWARE/wiki).
 
 ## Utilisation générale du Module TIC
 Le Module TIC possède 2 modes de fonctionnements sur le réseau WIFI :
@@ -33,6 +33,6 @@ Et permet d'accéder aux données issues du compteur électrique Linky au traver
 
 <img width="314" height="624" alt="Utilisation" src="https://github.com/user-attachments/assets/5512c53c-da75-4e8a-a256-51332b452cd3" />
 
-La configuration et l'utilisation du Module TIC sont expliqué [ici](https://github.com/bastoon577-lang/Module-TIC-SOFTWARE/wiki/Configuration-et-utilisation-du-Module-TIC).
+La configuration et l'utilisation du Module TIC sont expliqué [ici](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC).
  
  ###### Auteur : *Sébastien DALIGAULT*. 
