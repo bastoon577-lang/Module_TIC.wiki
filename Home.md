@@ -32,6 +32,9 @@ Le Module TIC possède 2 modes de fonctionnements sur le réseau WIFI :
  1. Mode sur réseau.
  2. Mode autonome.
 
+<img width="551" height="317" alt="Modes" src="https://github.com/user-attachments/assets/ddb9c2d5-41ed-4786-b467-dac1ae6702d6" />
+
+
 Le _mode sur réseau_ permet la connexion du Module TIC sur un réseau LAN existant au travers d'un hotspot Wifi tandis que le _mode autonome_ permet la création d'un hotspot Wifi via le Module TIC.
 
 Dans tous les cas, le Module permet d'accéder aux données issues du compteur électrique Linky au travers d'un terminal (mobile, PC, tablette), mais aussi et surtout, au travers d'un mécanisme [WebSocket](https://en.wikipedia.org/wiki/WebSocket#:~:text=The%20WebSocket%20protocol%20enables%20full,from%20and%20to%20the%20server.) client, dont vous trouverez un Script permettant la lecture en Python [ici](https://github.com/bastoon577-lang/websocket-client?tab=readme-ov-file).
