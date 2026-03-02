@@ -6,7 +6,7 @@ Table des matières
  1. [Qu'est-ce que le bornier TIC Linky ?](https://github.com/bastoon577-lang/Module_TIC/wiki#quest-ce-que-le-bornier-tic-linky-)
  2. [Comment fonctionne le Module TIC ?](https://github.com/bastoon577-lang/Module_TIC/wiki#comment-fonctionne-le-module-tic-)
  3. [Utilisation générale du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic)
- 4. [Configuration et utilisation du Module TIC]https://github.com/bastoon577-lang/Module_TIC/wiki#comment-fonctionne-le-module-tic-)
+ 4. [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki#configuration-et-utilisation-du-module-tic)
 *******
 
 ## Qu'est-ce que le bornier TIC Linky ?
