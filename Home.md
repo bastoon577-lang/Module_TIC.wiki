@@ -6,7 +6,7 @@ Table des matières
  1. [Qu'est-ce que le bornier TIC Linky ?](https://github.com/bastoon577-lang/Module_TIC/wiki#quest-ce-que-le-bornier-tic-linky-)
  2. [Comment fonctionne le Module TIC ?](https://github.com/bastoon577-lang/Module_TIC/wiki#comment-fonctionne-le-module-tic-)
  3. [Utilisation générale du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic)
- 4. [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC)
+ 4. [Configuration et utilisation du Module TIC]https://github.com/bastoon577-lang/Module_TIC/wiki#comment-fonctionne-le-module-tic-)
 *******
 
 ## Qu'est-ce que le bornier TIC Linky ?
@@ -38,6 +38,10 @@ Le Module TIC possède 2 modes de fonctionnements sur le réseau WIFI :
 Le _mode sur réseau_ permet la connexion du Module TIC sur un réseau LAN existant au travers d'un hotspot Wifi tandis que le _mode autonome_ permet la création d'un hotspot Wifi via le Module TIC.
 
 Dans tous les cas, le Module permet d'accéder aux données issues du compteur électrique Linky au travers d'un terminal (mobile, PC, tablette), mais aussi et surtout, au travers d'un mécanisme [WebSocket](https://en.wikipedia.org/wiki/WebSocket#:~:text=The%20WebSocket%20protocol%20enables%20full,from%20and%20to%20the%20server.) client, dont vous trouverez un Script permettant la lecture en Python [ici](https://github.com/bastoon577-lang/websocket-client?tab=readme-ov-file).
+
+## Configuration et utilisation du Module TIC
+
+Veuillez vous référer au Wiki [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC).
 
  
  ###### Auteur : *Sébastien DALIGAULT*. 
