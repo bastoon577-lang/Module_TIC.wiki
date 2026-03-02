@@ -13,7 +13,7 @@ Il est tout d'abord nécessaire de :
 
 En fonction du [contexte réseau que vous souhaitez adopter](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic), effectuer la configuration pas à pas.
 
-<img width="829" height="178" alt="Configuration" src="https://github.com/user-attachments/assets/2b0d0640-0546-4eb5-aa34-1f2ce0a224dc" />
+<img width="1358" height="364" alt="CONFIGURATION" src="https://github.com/user-attachments/assets/f7350962-6eea-470a-a7d6-03a123d2e8e1" />
 
 ## Utilisation du Module TIC
 Le Module TIC est maintenant prêt à être utilisé; vous pouvez:
