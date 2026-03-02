@@ -1,5 +1,5 @@
-# Module_TIC (Partie logicielle)
-Le Module TIC est un équippement capable d'extraire les données issues du bornier TIC du compteur Linky et de les partager/offrir
+# Module_TIC
+Le Module TIC est un équipement capable d'extraire les données issues du bornier TIC du compteur Linky et de les partager/offrir
 sur un réseau TCP/IP au travers du WIFI.
 
 *******
