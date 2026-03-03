@@ -16,5 +16,7 @@ Le Module TIC est munie de 2 borniers 2 points permettant un raccordement :
 L'électronique est très simple, et intègre:
  1. Une alimentation AC/DC (230Vac/3V3) (CINCON / CFM06S033-E).
  2. Un optocoupleur (SCH620A).
+ 3. Un bouton poussoir.
+ 4. Un emplacement pour l'ESP01.
 
 #### Auteur : *Sébastien DALIGAULT*. 
