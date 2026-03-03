@@ -11,4 +11,10 @@ Le Module TIC est munie de 2 borniers 2 points permettant un raccordement :
  1. Sur une source 230Vac.
  2. Sur le bornier TIC du compteur Linky.
 
+## PCB
+
+L'électronique est très simple, et intègre:
+ 1. Une alimentation AC/DC (230Vac/3V3) (CINCON / .
+ 2. Un optocoupleur 
+
 #### Auteur : *Sébastien DALIGAULT*. 
