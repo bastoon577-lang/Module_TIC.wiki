@@ -23,4 +23,6 @@ Il intègre:
  3. Un bouton poussoir.
  4. Un emplacement pour l'ESP01.
 
+Le schéma de câblage est disponible [ici](https://github.com/bastoon577-lang/Module_TIC/tree/main/HARDWARE/PCB), le PCB est en cours de réalisation...
+
 #### Auteur : *Sébastien DALIGAULT*. 
