@@ -1,5 +1,5 @@
 # Module_TIC
-Le Module TIC est un équippement fonctionnant sur plateforme [ESP01](https://www.captain-arduino.fr/esp8266-01s/) capable d'extraire les données issues du bornier TIC du compteur Linky et de les partager/offrir sur un réseau TCP/IP au travers du WIFI et d'un mécanisme WebSocket.
+Le Module TIC est un équipement fonctionnant sur plateforme [ESP01](https://www.captain-arduino.fr/esp8266-01s/) capable d'extraire les données issues du bornier TIC du compteur Linky et de les partager/offrir sur un réseau TCP/IP au travers du WIFI et d'un mécanisme WebSocket.
 
 *******
 Table des matières
