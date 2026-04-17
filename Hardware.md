@@ -18,11 +18,14 @@ L'électronique est très simple, voici le synopsis:
 <img width="358" height="138" alt="Synopsis" src="https://github.com/user-attachments/assets/c6846a4d-0634-4c4e-9d1e-6d6ad3f0b3e5" />
 
 Il intègre:
- 1. Une alimentation AC/DC (230Vac/3V3) (CINCON / CFM06S033-E).
- 2. Un optocoupleur (SCH620A).
- 3. Un bouton poussoir.
- 4. Un emplacement pour l'ESP01.
+ 1. Un bornier d'alimentation 230Vac,
+ 2. Un bornier de données TIC (relié sur les bornes I1 et I2 du compteur Linky),
+ 3. Une alimentation AC/DC (230Vac/3V3) (CFM06S033-E) ou (AM21-3W033),
+ 4. Une protection par fusible réarmable (pouvant être shuntée par jumper sur H1),
+ 5. Un optocoupleur (SCH620A),
+ 6. Un bouton poussoir (permettant un RESET),
+ 7. Un emplacement pour l'ESP01.
 
-Le schéma de câblage est disponible [ici](https://github.com/bastoon577-lang/Module_TIC/tree/main/HARDWARE/PCB), le PCB est en cours de réalisation...
+Le schéma de câblage est disponible [ici](https://github.com/bastoon577-lang/Module_TIC/tree/main/HARDWARE/PCB), ainsi que l'ensemble permettant la mise en production du PCB.
 
 #### Auteur : *Sébastien DALIGAULT*. 
