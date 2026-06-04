@@ -18,7 +18,7 @@ Il est tout d'abord nécessaire de :
 
 En fonction du [contexte réseau que vous souhaitez adopter](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic), effectuer la configuration pas à pas exposée par l'application WEB du Module TIC.
 
-<img width="1346" height="323" alt="CONFIGURATION" src="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" />
+<div align="center"><img width="1346" height="323" alt="CONFIGURATION" src="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" /></div>
 
 
 ## Utilisation du Module TIC
@@ -26,7 +26,7 @@ Le Module TIC est maintenant prêt à être utilisé; vous pouvez:
  1. Consulter les données TIC au travers de l'interface WEB offert par le Module TIC.
  2. Consulter les données TIC au travers d'un service [WebSockets Client](https://github.com/bastoon577-lang/websocket-client).
 
-https://github.com/user-attachments/assets/91f561cf-4364-4eaf-bc3b-9f14595d41f4
+<div align="center">https://github.com/user-attachments/assets/91f561cf-4364-4eaf-bc3b-9f14595d41f4</div>
 
 ## Retour en configuration par défaut
 
