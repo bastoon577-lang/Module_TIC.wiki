@@ -25,14 +25,14 @@ Pour fonctionner, le Module TIC doit être un équipement complet regroupant:
 
 Conçu pour une intégration sur rail DIN dans le tableau électrique de l'habitat, le Module TIC doit être connecté au bornier TIC du compteur Linky et à une source d'alimentation 230Vac.
 
-<img width="669" height="343" alt="ns_attach_image_26281648286223959" src="https://github.com/user-attachments/assets/45fe7666-8c64-4c39-b018-55b545891785" />
+<div align="center"><img width="669" height="343" alt="ns_attach_image_26281648286223959" src="https://github.com/user-attachments/assets/45fe7666-8c64-4c39-b018-55b545891785" /></div>
 
 ## Utilisation générale du Module TIC
 Le Module TIC possède 2 modes de fonctionnements sur le réseau WIFI :
  1. Mode sur réseau.
  2. Mode autonome.
 
-<img width="551" height="317" alt="Modes" src="https://github.com/user-attachments/assets/ddb9c2d5-41ed-4786-b467-dac1ae6702d6" />
+<div align="center"><img width="551" height="317" alt="Modes" src="https://github.com/user-attachments/assets/ddb9c2d5-41ed-4786-b467-dac1ae6702d6" /></div>
 
 
 Le _mode sur réseau_ permet la connexion du Module TIC sur un réseau LAN existant au travers d'un hotspot Wifi tandis que le _mode autonome_ permet la création d'un hotspot Wifi via le Module TIC.
