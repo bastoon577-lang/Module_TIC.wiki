@@ -43,7 +43,7 @@ Dans tous les cas, le Module permet d'accéder aux données issues du compteur �
 
 ## Configuration et utilisation du Module TIC
 
-Veuillez vous référer au Wiki [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC).
+Veuillez vous référer au Wiki [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC) ou consulter [la notice d'utilisation](https://github.com/bastoon577-lang/Module_TIC/blob/main/USER_MANUAL/Notice%20Module%20TIC.pdf).
 
  
 #### Auteur : *Sébastien DALIGAULT*. 
