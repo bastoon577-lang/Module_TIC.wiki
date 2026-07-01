@@ -26,4 +26,18 @@ L'ensemble du matériel nécessaire (**avec les composants montés**) incluant:
 
 <div align="center"><img width="604" height="518" alt="ModuleTIC" src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" /></div>
 
+## BOM
+Les composants nécessaires sont les suivants:
+| Composant | Référence | Quantité | 
+| :--- | :--- | :--- |
+| ESP-01 | ESP-01 | 1 |
+| Bornier 2P | KF350 3.5mm | 2 |
+| Pin Header | 2x4 | 1 |
+| Alimentation (type 1) | CFM06S120-E | 1 |
+| Alimentation (type 2) | AM21-3W033V | 1 |
+| Micro-Interrupteur | Tactile B3F-1020 | 1 |
+| Opto-Coupleur | SFH620 DIP4 | 1 |
+| Résistance carbone | 1/4W 1KOhms | 1 |
+| Fusible PPTC | 0.8A 250V | 1 |
+
 #### Auteur : *Sébastien DALIGAULT*. 
