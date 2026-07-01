@@ -39,5 +39,6 @@ Les composants nécessaires sont les suivants:
 | Opto-Coupleur | SFH620 DIP4 | 1 |
 | Résistance carbone | 1/4W 1KOhms | 1 |
 | Fusible PPTC | 0.8A 250V | 1 |
+| Boitier de jonction DIN | N/C | 1 |
 
 #### Auteur : *Sébastien DALIGAULT*. 
