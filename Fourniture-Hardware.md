@@ -6,7 +6,13 @@ Je peux vous fournir le matériel nécessaire, rentrez en contact avec moi [mail
 
 Le PCB uniquement (**sans les composants**).
 
-<div align="center"><img width="300" height="350" alt="3D_PCB4_1_2026-06-16(1)" src="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" /></div>
+<div align="center">
+  <picture>
+    <source media="(min-width: 300px)" srcset="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" />
+    <source media="(min-width: 350px)" srcset="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" />
+    <img src="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" alt="ModuleTIC"/>
+  </picture>
+</div>
 
 # Package 2 (15€)
 
@@ -15,7 +21,13 @@ L'ensemble du matériel nécessaire (**avec les composants non montés**) inclua
  * Les composants,
  * Le boitier (**non percé**).
 
-<div align="center"><img width="300" height="350" alt="3D_PCB4_1_2026-06-16" src="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" /></div>
+<div align="center">
+  <picture>
+    <source media="(min-width: 300px)" srcset="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" />
+    <source media="(min-width: 350px)" srcset="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" />
+    <img src="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" alt="ModuleTIC"/>
+  </picture>
+</div>
 
 # Package 3 (40€)
 
@@ -24,7 +36,13 @@ L'ensemble du matériel nécessaire (**avec les composants montés**) incluant:
  * Les composants,
  * Le boitier (**percé**).
 
-<div align="center"><img width="604" height="518" alt="ModuleTIC" src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" /></div>
+<div align="center">
+  <picture>
+    <source media="(min-width: 300px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
+    <source media="(min-width: 350px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
+    <img src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" alt="ModuleTIC"/>
+  </picture>
+</div>
 
 ## BOM
 Les composants nécessaires sont les suivants:
