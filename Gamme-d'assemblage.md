@@ -22,13 +22,16 @@ Intégrer l'ensemble des composants sur la partie supérieure du PCB ModuleTIC (
 > ⚠️ **L'optocoupleur** possède un sens de montage qu'il est nécessaire de respecter. Positionner la mire de celui-ci en haut à gauche (côté convertisseur AC/DC) comme présenté dans l'image ci-dessous.
 
 <picture>
-   <source media="(min-width: 768px)" srcset="[desktop-image.gif](https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002)" />
-   <source media="(min-width: 500px)" srcset="[tablet-image.png](https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002)" />
+   <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" />
+   <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" />
    <img src="https://github.com/user-attachments/assets/f0e94a98-0f83-4548-927b-2211d8b8f467" alt="ModuleTIC without AC/DC"/>
 </picture>
 
-
-<img width="3000" height="500" alt="2" src="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" />
+<picture>
+   <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" />
+   <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" />
+   <img src="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" alt="ModuleTIC with AC/DC"/>
+</picture>
 
 ## Assemblage du boitier
 
@@ -38,7 +41,11 @@ Percer la boite pour permettre l'intégration :
 
 Puis positionner le ModuleTIC par l'intermédiaire des vis dans le fond de la boite.
 
-<img width="764" height="502" alt="3" src="https://github.com/user-attachments/assets/c245c571-1cf9-402c-ab5d-f81af0b500a3" />
+<picture>
+   <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/c245c571-1cf9-402c-ab5d-f81af0b500a3" />
+   <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/c245c571-1cf9-402c-ab5d-f81af0b500a3" />
+   <img src="https://github.com/user-attachments/assets/c245c571-1cf9-402c-ab5d-f81af0b500a3" alt="Boitier"/>
+</picture>
 
 ## Configuration et utilisation du Module TIC
 
