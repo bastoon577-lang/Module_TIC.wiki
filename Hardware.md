@@ -31,6 +31,8 @@ Il intègre:
  6. Un bouton poussoir (permettant un RESET),
  7. Un emplacement pour l'ESP01.
 
-Le schéma de câblage est disponible [ici](https://github.com/bastoon577-lang/Module_TIC/tree/main/HARDWARE/PCB), ainsi que l'ensemble permettant la mise en production du PCB.
+J'ai mis à disposition les sources complètes (BOM, GERBER, etc.) pour la reproduction du PCB ModuleTIC [ici](https://oshwlab.com/sebastiendaligault577/module-tic) que j'ai fait imprimé chez [JLCPCB](https://jlcpcb.com/fr/?from=t1_france&gad_source=1&gad_campaignid=22816912221&gclid=CjwKCAjwxb7RBhA5EiwAQ-AAdAA14H3HSPcA5iJi0b9ELBZxiE4g4ar-gzyYgUTeqq2lm2xu-K8XbBoCG00QAvD_BwE).
+
+J'ai du matériel à disposition [ici](https://github.com/bastoon577-lang/Module_TIC/wiki/Fourniture-Hardware) 😉
 
 #### Auteur : *Sébastien DALIGAULT*. 
