@@ -22,8 +22,8 @@ Intégrer l'ensemble des composants sur la partie supérieure du PCB ModuleTIC (
 > ⚠️ **L'optocoupleur** possède un sens de montage qu'il est nécessaire de respecter. Positionner la mire de celui-ci en haut à gauche (côté convertisseur AC/DC) comme présenté dans l'image ci-dessous.
 
 <picture>
-   <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" />
-   <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" />
+   <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/f0e94a98-0f83-4548-927b-2211d8b8f467" />
+   <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/f0e94a98-0f83-4548-927b-2211d8b8f467" />
    <img src="https://github.com/user-attachments/assets/f0e94a98-0f83-4548-927b-2211d8b8f467" alt="ModuleTIC without AC/DC"/>
 </picture>
 
