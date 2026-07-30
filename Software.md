@@ -9,8 +9,6 @@ La compilation du code peut être effectuée par l'intermédiaire du logiciel Ar
 
 <div align="center">
   <picture>
-    <source media="(min-width: 652px)" srcset="https://github.com/user-attachments/assets/f1e59d57-ca56-42a4-b17c-885733d5c665" />
-    <source media="(min-width: 736px)" srcset="https://github.com/user-attachments/assets/f1e59d57-ca56-42a4-b17c-885733d5c665" />
     <img src="https://github.com/user-attachments/assets/f1e59d57-ca56-42a4-b17c-885733d5c665" alt="ModuleTIC"/>
   </picture>
 </div>
@@ -22,8 +20,6 @@ Brancher l'adaptateur munie de l'ESP01, puis téléverser via l'IDE Arduino.
 
 <div align="center">
   <picture>
-    <source media="(min-width: 652px)" srcset="https://github.com/user-attachments/assets/473dc032-417a-44c3-8c5a-482ae236f908" />
-    <source media="(min-width: 736px)" srcset="https://github.com/user-attachments/assets/473dc032-417a-44c3-8c5a-482ae236f908" />
     <img src="https://github.com/user-attachments/assets/473dc032-417a-44c3-8c5a-482ae236f908" alt="ModuleTIC"/>
   </picture>
 </div>
