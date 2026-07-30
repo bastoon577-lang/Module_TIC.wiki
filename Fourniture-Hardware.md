@@ -2,44 +2,38 @@ Je peux vous fournir le matériel nécessaire, rentrez en contact avec moi [mail
 
 **L'ESP01 sera flashé avec la dernière release en date dans l'esemble des package.**
 
-# Package 1 (1€)
+# Package 1 (1€) disponible [ici](https://www.leboncoin.fr/ad/accessoires_informatique/3228404069)
 
 Le PCB uniquement (**sans les composants**).
 
 <div align="center">
   <picture>
-    <source media="(min-width: 300px)" srcset="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" />
-    <source media="(min-width: 350px)" srcset="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" />
     <img src="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" alt="ModuleTIC"/>
   </picture>
 </div>
 
-# Package 2 (15€)
+# Package 2 (15€) disponible [ici](https://www.leboncoin.fr/ad/accessoires_informatique/3228407853)
 
 L'ensemble du matériel nécessaire (**avec les composants non montés**) incluant:
  * Le PCB,
- * Les composants,
+ * Les composants (**en sechet**),
  * Le boitier (**non percé**).
 
 <div align="center">
   <picture>
-    <source media="(min-width: 300px)" srcset="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" />
-    <source media="(min-width: 350px)" srcset="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" />
     <img src="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" alt="ModuleTIC"/>
   </picture>
 </div>
 
-# Package 3 (40€)
+# Package 3 (40€) disponible [ici](https://www.leboncoin.fr/ad/accessoires_informatique/3228410704)
 
 L'ensemble du matériel nécessaire (**avec les composants montés**) incluant:
  * Le PCB,
- * Les composants,
+ * Les composants (**montés**),
  * Le boitier (**percé**).
 
 <div align="center">
   <picture>
-    <source media="(min-width: 300px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
-    <source media="(min-width: 350px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
     <img src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" alt="ModuleTIC"/>
   </picture>
 </div>
