@@ -3,8 +3,6 @@ Le Module TIC est un équipement fonctionnant sur plateforme [ESP01](https://www
 
 <div align="center">
   <picture>
-    <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
-    <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
     <img src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" alt="ModuleTIC"/>
   </picture>
 </div>
@@ -35,8 +33,6 @@ Conçu pour une intégration sur rail DIN dans le tableau électrique de l'habit
 
 <div align="center">
   <picture>
-    <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/45fe7666-8c64-4c39-b018-55b545891785" />
-    <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/45fe7666-8c64-4c39-b018-55b545891785" />
     <img src="https://github.com/user-attachments/assets/45fe7666-8c64-4c39-b018-55b545891785" alt="ModuleTIC"/>
   </picture>
 </div>
@@ -48,8 +44,6 @@ Le Module TIC possède 2 modes de fonctionnements sur le réseau WIFI :
 
 <div align="center">
   <picture>
-    <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/ddb9c2d5-41ed-4786-b467-dac1ae6702d6" />
-    <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/ddb9c2d5-41ed-4786-b467-dac1ae6702d6" />
     <img src="https://github.com/user-attachments/assets/ddb9c2d5-41ed-4786-b467-dac1ae6702d6" alt="ModuleTIC"/>
   </picture>
 </div>
