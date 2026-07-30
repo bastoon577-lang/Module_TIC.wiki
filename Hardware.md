@@ -4,8 +4,6 @@ Intégré dans un boitier pouvant être acheté sur [Amazon](https://www.amazon.
 
 <div align="center">
   <picture>
-    <source media="(min-width: 300px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
-    <source media="(min-width: 350px)" srcset="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" />
     <img src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" alt="ModuleTIC"/>
   </picture>
 </div>
@@ -18,7 +16,11 @@ Le Module TIC est munie de 2 borniers 2 points permettant un raccordement :
 
 L'électronique est très simple, voici le synopsis:
 
-<div align="center"><img width="358" height="138" alt="Synopsis" src="https://github.com/user-attachments/assets/c6846a4d-0634-4c4e-9d1e-6d6ad3f0b3e5" /></div>
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/c6846a4d-0634-4c4e-9d1e-6d6ad3f0b3e5" alt="ModuleTIC"/>
+  </picture>
+</div>
 
 Il intègre:
  1. Un bornier d'alimentation 230Vac,
