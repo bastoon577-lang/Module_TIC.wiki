@@ -1,8 +1,8 @@
-Je peux vous fournir le matériel nécessaire, rentrez en contact avec moi [mail](mailto:bastoon577@gmail.com) avec l'objet `[HARDWARE MODULE TIC]` pour faire votre demande; je définie différents packages exposés ci-dessous:
+Je peux vous fournir le matériel nécessaire, rentrez en contact avec moi [mail](mailto:bastoon577@gmail.com) avec l'objet `[HARDWARE MODULE TIC]` pour faire votre demande; ou encore sur [mon profil LeBonCoin](https://www.leboncoin.fr/profile/026f94ab-a90c-44af-9d67-93dc10ccff26/offers) je définie différents packages exposés ci-dessous:
 
 **L'ESP01 sera flashé avec la dernière release en date dans l'esemble des package.**
 
-# Package 1 (1€) disponible [ici](https://www.leboncoin.fr/profile/026f94ab-a90c-44af-9d67-93dc10ccff26/offers)
+# Package 1 (1€)
 
 Le PCB uniquement (**sans les composants**).
 
@@ -12,7 +12,7 @@ Le PCB uniquement (**sans les composants**).
   </picture>
 </div>
 
-# Package 2 (15€) disponible [ici](https://www.leboncoin.fr/profile/026f94ab-a90c-44af-9d67-93dc10ccff26/offers)
+# Package 2 (15€)
 
 L'ensemble du matériel nécessaire (**avec les composants non montés**) incluant:
  * Le PCB,
@@ -25,7 +25,7 @@ L'ensemble du matériel nécessaire (**avec les composants non montés**) inclua
   </picture>
 </div>
 
-# Package 3 (40€) disponible [ici](https://www.leboncoin.fr/profile/026f94ab-a90c-44af-9d67-93dc10ccff26/offers)
+# Package 3 (40€)
 
 L'ensemble du matériel nécessaire (**avec les composants montés**) incluant:
  * Le PCB,
