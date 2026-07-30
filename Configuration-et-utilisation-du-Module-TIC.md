@@ -20,8 +20,6 @@ En fonction du [contexte réseau que vous souhaitez adopter](https://github.com/
 
 <div align="center">
   <picture>
-    <source media="(min-width: 768px)" srcset="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" />
-    <source media="(min-width: 500px)" srcset="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" />
     <img src="https://github.com/user-attachments/assets/ab2be39c-43ed-4d27-b17a-17238485e17c" alt="ModuleTIC"/>
   </picture>
 </div>
