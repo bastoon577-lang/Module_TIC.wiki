@@ -14,6 +14,7 @@
 | **Boitier plastique** | 1 |
 | **Guide lumineux** | 1 |
 | **Vis** | 2 |
+| **Etiquette Module TIC** | 1 |
 
 ## Assemblage du PCB
 
@@ -33,14 +34,16 @@ Puis, intégrer le convertisseur AC/DC et l'ESP01 :
 
 ## Assemblage du boitier
 
-Percer la boite pour permettre l'intégration :
-* Du guide lumineux
-* De l'accès au bouton Reset
+Déposer l’étiquette autocollante "Module TIC" sur la face avant du boitier, puis, percer la boite aux emplacements :
+* Status LED,
+* Reset.
 
-Puis positionner le ModuleTIC par l'intermédiaire des vis dans le fond de la boite.
+Positionner le guide lumineux au travers du trou "Status LED".
+
+Puis intégrer le Module TIC à l'aide des vis dans le fond de la boite.
 
 <picture>
-   <img src="https://github.com/user-attachments/assets/c245c571-1cf9-402c-ab5d-f81af0b500a3" alt="Boitier"/>
+   <img src="https://github.com/user-attachments/assets/f6c3b767-9e89-4c3f-935c-964590e60090" alt="Boitier"/>
 </picture>
 
 ## Configuration et utilisation du Module TIC
