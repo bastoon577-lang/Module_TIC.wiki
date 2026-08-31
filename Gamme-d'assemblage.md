@@ -34,7 +34,7 @@ Puis, intégrer le convertisseur AC/DC et l'ESP01 :
 
 ## Assemblage du boitier
 
-Déposer l’étiquette autocollante "Module TIC" sur la face avant du boitier, puis, percer la boite aux emplacements :
+Déposer [l’étiquette autocollante "Module TIC"](https://github.com/bastoon577-lang/Module_TIC/tree/main/HARDWARE/PLASTURGIE) sur la face avant du boitier, puis, percer la boite aux emplacements :
 * Status LED,
 * Reset.
 
