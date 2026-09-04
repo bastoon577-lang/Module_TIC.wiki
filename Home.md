@@ -22,6 +22,7 @@ Table des matières
  2. [Comment fonctionne le Module TIC ?](https://github.com/bastoon577-lang/Module_TIC/wiki#comment-fonctionne-le-module-tic-)
  3. [Utilisation générale du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki#utilisation-g%C3%A9n%C3%A9rale-du-module-tic)
  4. [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki#configuration-et-utilisation-du-module-tic)
+ 5. [Compatibilité Home Assistant](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant)
 *******
 
 ## Qu'est-ce que le bornier TIC Linky ?
@@ -64,6 +65,5 @@ Dans tous les cas, le Module permet d'accéder aux données issues du compteur �
 ## Configuration et utilisation du Module TIC
 
 Veuillez vous référer au Wiki [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC) ou consulter [la notice d'utilisation](https://github.com/bastoon577-lang/Module_TIC/blob/main/USER_MANUAL/Notice%20Module%20TIC.pdf).
-
  
 #### Auteur : *Sébastien DALIGAULT*. 
