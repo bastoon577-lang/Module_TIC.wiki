@@ -260,4 +260,13 @@ La mise à jour du Module TIC peut être effectuer avec [l'utilitaire OTA_Update
   </picture>
 </div>
 
+Le données issues du Module TIC seront alors disponibles dans l'interface de Home Assistant :
+
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/e83504f6-8d16-4796-8863-a0f3246de886"/>
+  </picture>
+</div>
+
+
 #### Auteur : *Sébastien DALIGAULT*. 
