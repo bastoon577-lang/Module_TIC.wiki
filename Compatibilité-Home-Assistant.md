@@ -14,8 +14,8 @@ Table des matières
  1. [Installer le Module TIC sur votre réseau](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#installer-le-module-tic-sur-votre-r%C3%A9seau) 
  2. [Installation de ESPHome](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#installation-de-esphome)
  3. [Génération du firmware](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#g%C3%A9n%C3%A9ration-du-firmware)
- 4. [Migration vers le firmware Home Assistant par OTA](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#mise-%C3%A0-jour-du-module-tic)
- 5. [Re-migration vers un Module TIC_vx-xx-xx par OTA]()
+ 4. [Migration vers le firmware Home Assistant par OTA](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#migration-vers-le-firmware-home-assistant-par-ota)
+ 5. [Re-migration vers un Module TIC_vx-xx-xx par OTA](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#re-migration-vers-un-module-tic_vx-xx-xx-par-ota)
 *******
 
 ## Installer le Module TIC sur votre réseau
