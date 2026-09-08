@@ -7,17 +7,16 @@
 **Le Module TIC peut être rendu compatible pour fonctionner avec l'environnement [Home Assistant](https://www.home-assistant.io/)**, un logiciel gratuit et open-source qui centralise et automatise tous les appareils connectés de la maison sur une seule interface.
 
 > ⚠️ Je pars du principe qu'une installation **Home Assistant est déjà déployée sur votre installation** et que **vous n'êtes pas en mesure de [flasher l'ESP01](https://github.com/bastoon577-lang/Module_TIC/wiki/Software#flasher-lesp01)** pour effectuer la migration vers la compatibilité Home Assistant.
-Je vous donne donc ici les moyens d'effectuer la migration sans avoir à flasher l'ESP01, néanmoins, attention, le retour en arrière n'est pas simple !
+Je vous donne donc ici les moyens d'effectuer la migration sans avoir à flasher l'ESP01.
 
 *******
 Table des matières
- 1. [Installer le Module TIC sur votre réseau](#Install) 
- 2. [Installation de ESPHome](#ESPHome)
- 3. [Génération du firmware](#Build)
- 4. [Mise à jour du Module TIC](#Update)
+ 1. [Installer le Module TIC sur votre réseau](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#installer-le-module-tic-sur-votre-r%C3%A9seau) 
+ 2. [Installation de ESPHome](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#installation-de-esphome)
+ 3. [Génération du firmware](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#g%C3%A9n%C3%A9ration-du-firmware)
+ 4. [Migration vers le firmware Home Assistant par OTA](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant#mise-%C3%A0-jour-du-module-tic)
+ 5. [Re-migration vers un Module TIC_vx-xx-xx par OTA]()
 *******
-
-<div id='Install'/>
 
 ## Installer le Module TIC sur votre réseau
 
@@ -30,8 +29,6 @@ Celui-ci doit être accessible sur le réseau et vous permettre de consulter les
   </picture>
 </div>
 
-<div id='ESPHome'/>
-
 ## Installation de ESPHome
 
 Dans l'interface de Home Assistant, installez l'application **ESPHome**:
@@ -40,8 +37,6 @@ Dans l'interface de Home Assistant, installez l'application **ESPHome**:
     <img src="https://github.com/user-attachments/assets/ab4bef05-8cfb-4c42-b610-eaa2d195fa32"/>
   </picture>
 </div>
-
-<div id='Build'/> 
 
 ## Génération du firmware
 
@@ -72,13 +67,20 @@ esp8266:
 # logger désactivé sur le port série car GPIO3 (RX) sert au Linky
 logger:
   baud_rate: 0 # Désactive l'écriture sur le port série (RX/TX)
-  
+
 api:
   encryption:
     key: "nSN3O2k2vJQF/manp1gNaaKbBh+/YFRb8zR41Hzk0a0="
 
 ota:
   - platform: esphome
+
+# ==========================================
+#  SERVEUR WEB EMBARQUÉ
+# ==========================================
+
+web_server:
+  port: 80
 
 # ==========================================
 #  CONFIGURATION WI-FI ET GESTION DES CLIGNOTEMENTS
@@ -121,7 +123,6 @@ uart:
   data_bits: 7
   parity: EVEN
   stop_bits: 1
-  rx_buffer_size: 512
 
 # Composant Téléinfo
 teleinfo:
@@ -133,39 +134,40 @@ teleinfo:
 sensor:
   - platform: teleinfo
     tag_name: "PAPP"
-    name: "Puissance Apparente"
+    name: "PAPP"
     unit_of_measurement: "VA"
+    device_class: "apparent_power"
     icon: mdi:flash
 
   - platform: teleinfo
     tag_name: "HCHP"
-    name: "Index HP"
+    name: "HCHP"
     unit_of_measurement: "Wh"
     device_class: "energy"
     state_class: "total_increasing"
 
   - platform: teleinfo
     tag_name: "HCHC"
-    name: "Index HC"
+    name: "HCHC"
     unit_of_measurement: "Wh"
     device_class: "energy"
     state_class: "total_increasing"
 
   - platform: teleinfo
     tag_name: "IINST"
-    name: "Intensité Instantanée"
+    name: "IINST"
     unit_of_measurement: "A"
     icon: mdi:current-ac
 
   - platform: teleinfo
     tag_name: "IMAX"
-    name: "Intensité Maximale"
+    name: "IMAX"
     unit_of_measurement: "A"
     icon: mdi:current-ac
 
   - platform: teleinfo
     tag_name: "ISOUSC"
-    name: "Intensité Souscrite"
+    name: "ISOUSC"
     unit_of_measurement: "A"
     icon: mdi:current-ac
 
@@ -173,27 +175,27 @@ sensor:
 text_sensor:
   - platform: teleinfo
     tag_name: "ADCO"
-    name: "Adresse Compteur"
+    name: "ADCO"
     icon: mdi:identifier
 
   - platform: teleinfo
     tag_name: "OPTARIF"
-    name: "Option Tarifaire"
+    name: "OPTARIF"
     icon: mdi:file-document-outline
 
   - platform: teleinfo
     tag_name: "PTEC"
-    name: "Période Tarifaire En Cours"
+    name: "PTEC"
     icon: mdi:clock-outline
 
   - platform: teleinfo
     tag_name: "HHPHC"
-    name: "Horaire HP HC"
+    name: "HHPHC"
     icon: mdi:clock-check-outline
 
   - platform: teleinfo
     tag_name: "MOTDETAT"
-    name: "Mot d'état"
+    name: "MOTDETAT"
     icon: mdi:information-outline
 
 # ==========================================
@@ -244,14 +246,14 @@ interval:
       - switch.toggle: led_bleue
 ```
 
-<div id='Update'/> 
-
 Ce fichier YAML reflète le fonctionnel actuel du Module TIC et permet:
 * De lire les données TIC du compteur Linky,
+* D'envoyer les données sur le serveur Home Assistant
+* D'ouvrir un serveur Web permettant de visualiser les données sur le Module TIC
 * D'effectuer le clignotement de la LED Status,
 * D'effectuer un Reset sur l'appuis du bouton Reset.
 
-## Mise à jour du Module TIC
+## Migration vers le firmware Home Assistant par OTA
 
 La mise à jour du Module TIC peut être effectuer avec [l'utilitaire OTA_Updater.exe](https://github.com/bastoon577-lang/OTA_Updater).
 <div align="center">
@@ -265,6 +267,20 @@ Le données issues du Module TIC seront alors disponibles dans l'interface de Ho
 <div align="center">
   <picture>
     <img src="https://github.com/user-attachments/assets/e83504f6-8d16-4796-8863-a0f3246de886"/>
+  </picture>
+</div>
+
+## Re-migration vers un Module TIC_vx-xx-xx par OTA
+
+Le retour vers le firmware d'origine ModuleTIC_vX-XX-XX est possible en utilisant l'interface Web du Module TIC Home assistant.
+Pour se faire :
+* Rendez-vous dans les [Releases Module TIC](https://github.com/bastoon577-lang/Module_TIC/releases)
+* Téléchargez le binaire Module_TIC_vX-XX-XX.bin
+* Mettre à jour le Module TIC au travers de son interface Web.
+
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/0f875ec3-18a0-47de-946e-e775776f7b88"/>
   </picture>
 </div>
 
