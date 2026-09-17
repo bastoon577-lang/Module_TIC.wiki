@@ -118,7 +118,6 @@ uart:
     mode:
       input: true
       pullup: true
-    inverted: true
   baud_rate: 1200
   data_bits: 7
   parity: EVEN
