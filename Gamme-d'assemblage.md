@@ -9,7 +9,7 @@
 | **Bornier 2 points** | 2 |
 | **Bouton poussoir** | 1 |
 | **Connecteur femelle 2x4** | 1 |
-| **Résistance** | 1 |
+| **Résistance 1K** | 2 |
 | **ESP01** | 1 |
 | **Boitier plastique** | 1 |
 | **Guide lumineux** | 1 |
@@ -30,6 +30,12 @@ Puis, intégrer le convertisseur AC/DC et l'ESP01 :
 
 <picture>
    <img src="https://github.com/user-attachments/assets/fcf531c7-c2bf-4a0b-b361-bac1d4dd5002" alt="ModuleTIC with AC/DC"/>
+</picture>
+
+> ⚠️ **Un BUG hardware est présent sur le PCB Module TIC v2**; il est nécessaire de positionner une résistance de 1K en pullup sur le signal UART de l'ESP01 !!!
+
+<picture>
+   <img src="https://github.com/user-attachments/assets/13234d91-f0e6-4112-ab58-dba483e32d72"/>
 </picture>
 
 ## Assemblage du boitier
