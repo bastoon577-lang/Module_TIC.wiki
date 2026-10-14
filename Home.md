@@ -4,7 +4,7 @@ Le Module TIC est un équipement fonctionnant sur plateforme [ESP01](https://www
 
 <div align="center">
   <picture>
-    <img src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" alt="ModuleTIC"/>
+    <img src="https://github.com/user-attachments/assets/abfe6fad-7e93-4d1f-a9b0-23274a106b8b" alt="ModuleTIC"/>
   </picture>
 </div>
 
