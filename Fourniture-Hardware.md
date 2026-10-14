@@ -1,31 +1,21 @@
-Je peux vous fournir le matériel nécessaire, rentrez en contact avec moi [mail](mailto:bastoon577@gmail.com) avec l'objet `[HARDWARE MODULE TIC]` pour faire votre demande; ou encore sur [mon profil LeBonCoin](https://www.leboncoin.fr/profile/026f94ab-a90c-44af-9d67-93dc10ccff26/offers) je définie différents packages exposés ci-dessous:
+Je peux vous fournir le matériel nécessaire sur [mon profil LeBonCoin](https://www.leboncoin.fr/profile/026f94ab-a90c-44af-9d67-93dc10ccff26/offers) je définie différents packages exposés ci-dessous:
 
 **L'ESP01 sera flashé avec la dernière release en date dans l'esemble des package.**
 
-# Package 1 (1€)
-
-Le PCB uniquement (**sans les composants**).
-
-<div align="center">
-  <picture>
-    <img src="https://github.com/user-attachments/assets/a3d0f527-65ba-4048-8c7c-8462a5dfda6a" alt="ModuleTIC"/>
-  </picture>
-</div>
-
-# Package 2 (15€)
+# Package 1
 
 L'ensemble du matériel nécessaire (**avec les composants non montés**) incluant:
  * Le PCB,
- * Les composants (**en sechet**),
+ * Les composants (**en sachet**),
  * Le boitier (**non percé**).
 
 <div align="center">
   <picture>
-    <img src="https://github.com/user-attachments/assets/943589c8-bae3-41aa-9c48-a17fcbc3cb03" alt="ModuleTIC"/>
+    <img src="https://github.com/user-attachments/assets/9de5477b-7c38-4793-a685-14997fc46488" alt="ModuleTIC"/>
   </picture>
 </div>
 
-# Package 3 (40€)
+# Package 2
 
 L'ensemble du matériel nécessaire (**avec les composants montés**) incluant:
  * Le PCB,
@@ -34,23 +24,11 @@ L'ensemble du matériel nécessaire (**avec les composants montés**) incluant:
 
 <div align="center">
   <picture>
-    <img src="https://github.com/user-attachments/assets/b665a905-9382-4bed-ac27-a94a206bf244" alt="ModuleTIC"/>
+    <img src="https://github.com/user-attachments/assets/233f720e-e28f-4d0b-9645-f0eb1a5697f5" alt="ModuleTIC"/>
   </picture>
 </div>
 
 ## BOM
-Les composants nécessaires sont les suivants:
-| Composant | Référence | Quantité | 
-| :--- | :--- | :--- |
-| ESP-01 | ESP-01 | 1 |
-| Bornier 2P | KF350 3.5mm | 2 |
-| Pin Header | 2x4 | 1 |
-| Alimentation (type 1) | CFM06S120-E | 1 |
-| Alimentation (type 2) | AM21-3W033V | 1 |
-| Micro-Interrupteur | Tactile B3F-1020 | 1 |
-| Opto-Coupleur | SFH620 DIP4 | 1 |
-| Résistance carbone | 1/4W 1KOhms | 1 |
-| Fusible PPTC | 0.8A 250V | 1 |
-| Boitier de jonction DIN | N/C | 1 |
+Les composants nécessaires sont exposés [ici](https://github.com/bastoon577-lang/Module_TIC/wiki/Gamme-d'assemblage#liste-du-mat%C3%A9riel).
 
 #### Auteur : *Sébastien DALIGAULT*. 
