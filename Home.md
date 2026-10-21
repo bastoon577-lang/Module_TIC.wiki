@@ -1,4 +1,4 @@
-# Module_TIC
+# ✋ Module_TIC
 
 Le Module TIC est un équipement fonctionnant sur plateforme [ESP01](https://www.captain-arduino.fr/esp8266-01s/) capable d'extraire les données issues du bornier TIC du compteur Linky. 
 
@@ -25,12 +25,12 @@ Table des matières
  5. [Compatibilité Home Assistant](https://github.com/bastoon577-lang/Module_TIC/wiki/Compatibilit%C3%A9-Home-Assistant)
 *******
 
-## Qu'est-ce que le bornier TIC Linky ?
+## 📌 Qu'est-ce que le bornier TIC Linky ?
 Le bornier TIC pour Télé-Information Client, tels que les compteurs Linky, sont des dispositifs installés par les fournisseurs d'énergie pour mesurer et enregistrer la consommation électrique des bâtiments intelligents. Les bornes du bornier TIC permettent le raccordement d'un conducteur de diamètre compris entre 0,4 et 1,4 mm (section de 0,12 à 1,5 mm²) pour une tension de sortie en TBT limité à 130 mW auto-alimenté sur la borne A. Les données transitent quant à elles sur les bornes I2 et I2 suivant le protocole décrit [ici](https://github.com/JordanMartin/linky-teleinfo/blob/master/linky-tic-specs.pdf).
 
 `TOUT SIMPLEMENT : CE BORNIER PERMET DE VISUALISER LES DONNÉES DE CONSOMMATION LIÉES AU COMPTEUR LES DIFFUSANT.`
 
-## Comment fonctionne le Module TIC ?
+## 🚀 Comment fonctionne le Module TIC ?
 Le Module TIC est construit autour d'un ESP01 munie d'un [ESP-8266](https://fr.wikipedia.org/wiki/ESP8266), et permet:
  * D'offrir une interface WEB permettant l'observation des données TIC en temps réel.
  * D'offrir les données TIC à tous types d'équipements souhaitant les exploiter au travers d'un mécanisme WebSocket.
@@ -47,7 +47,7 @@ Conçu pour une intégration sur rail DIN dans le tableau électrique de l'habit
   </picture>
 </div>
 
-## Utilisation générale du Module TIC
+## ▶️ Utilisation générale du Module TIC
 Le Module TIC possède 2 modes de fonctionnements sur le réseau WIFI :
  1. Mode sur réseau.
  2. Mode autonome.
@@ -62,7 +62,7 @@ Le _mode sur réseau_ permet la connexion du Module TIC sur un réseau LAN exist
 
 Dans tous les cas, le Module permet d'accéder aux données issues du compteur électrique Linky au travers d'un terminal (mobile, PC, tablette), mais aussi et surtout, au travers d'un mécanisme [WebSocket](https://en.wikipedia.org/wiki/WebSocket#:~:text=The%20WebSocket%20protocol%20enables%20full,from%20and%20to%20the%20server.) client, dont vous trouverez un Script permettant la lecture en Python [ici](https://github.com/bastoon577-lang/websocket-client?tab=readme-ov-file).
 
-## Configuration et utilisation du Module TIC
+## 🛠️ Configuration et utilisation du Module TIC
 
 Veuillez vous référer au Wiki [Configuration et utilisation du Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki/Configuration-et-utilisation-du-Module-TIC) ou consulter [la notice d'utilisation](https://github.com/bastoon577-lang/Module_TIC/blob/main/USER_MANUAL/Notice%20Module%20TIC.pdf).
  
