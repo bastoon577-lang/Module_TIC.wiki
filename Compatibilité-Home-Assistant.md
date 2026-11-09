@@ -43,8 +43,24 @@ Dans l'interface de Home Assistant, installez l'application **ESPHome**:
 Générer le **firmware compatible avec Home Assistant** en utilisant l'application **ESPHome** (installée précédemment) en prenant soins :
 * D'injecter l'un des [fichiers YAML](https://github.com/bastoon577-lang/Module_TIC/tree/main/HOME_ASSISTANT#configurations) en fonction du mode utilisé,
 * De modifier vos SSID/Clé Wifi,
+* De récupérer votre clé API,
 * De cliquer sur "Télécharger le binaire du firmware",
 * De télécharger le firmware.
+
+> ⚠️ Modifier vos SSID et clé WIFI avec les informations liées à votre point d'accès (BOX, routeur, etc.) :
+> ```
+> wifi:
+>   ssid: !secret wifi_ssid
+>   password: !secret wifi_password
+> ```
+
+> ⚠️ Prendre la clé API fournie à la création de l'équipement:
+> ```
+> api:
+>      encryption:
+>        key: "v5osKlnEuPECpmbMberIlnRmkW9O+vbxpt0vTiOsX8k="
+> ```
+
 
 <div align="center">
   <picture>
