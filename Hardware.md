@@ -1,6 +1,6 @@
 ## Module-TIC
 
-Intégré dans un boitier pouvant être acheté sur [Amazon](https://www.amazon.fr/dp/B07NP1SBT9?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3) où [AliExpress](https://fr.aliexpress.com/item/1005008979303015.html).
+Intégré dans un boitier pouvant être acheté sur [Amazon](https://www.amazon.fr/dp/B07NP1SBT9?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3) où [AliExpress](https://fr.aliexpress.com/item/1005008979303015.html) pouvant être intégré sur rail DIN dans un tableau électrique :
 
 <div align="center">
   <picture>
@@ -27,8 +27,8 @@ Il intègre:
  2. Un bornier de données TIC (relié sur les bornes I1 et I2 du compteur Linky),
  3. Une alimentation AC/DC (230Vac/3V3) (CFM06S033-E) ou (AM21-3W033),
  4. Une protection par fusible réarmable,
- 5. Un optocoupleur (SCH620A/LTV814),
- 6. Un MOSFET (2N7000/BS170),
+ 5. Un optocoupleur (SCH620A) ou (LTV814),
+ 6. Un MOSFET (2N7000) ou (BS170),
  7. Une résistance Pulldown 10K,
  8. Un résistance suiveuse 4K7,
  6. Un bouton poussoir (permettant un RESET),
