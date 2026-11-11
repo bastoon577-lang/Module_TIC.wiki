@@ -1,6 +1,6 @@
 Je peux vous fournir le matériel nécessaire sur [mon profil LeBonCoin](https://www.leboncoin.fr/profile/026f94ab-a90c-44af-9d67-93dc10ccff26/offers) je définie différents packages exposés ci-dessous:
 
-**L'ESP01 sera flashé avec la dernière release en date dans l'esemble des package.**
+**L'ESP01 sera flashé avec la dernière release en date dans l'ensemble des packages.**
 
 # Package 1
 
