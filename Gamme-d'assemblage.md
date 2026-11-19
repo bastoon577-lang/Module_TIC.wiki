@@ -11,7 +11,7 @@
 | **Bouton poussoir** | 1 | RESET | |
 | **Connecteur femelle 2x4** | 1 | J1 | |
 | **Résistance 10K** | 1 | R2 | ⚠️ |
-| **Résistance 4K7** | 1 | R1 | ⚠️ |
+| **Résistance 1K** | 1 | R1 | ⚠️ |
 | **MOSFET BS170 ou 2N7000** | 1 | Q1 | ⚠️ |
 | **ESP01** | 1 | Dans le connecteur J1 | |
 | **Boitier plastique** | 1 | | |
