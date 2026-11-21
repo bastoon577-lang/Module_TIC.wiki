@@ -10,8 +10,8 @@
 | **Bornier 2 points** | 1 | POWER | |
 | **Bouton poussoir** | 1 | RESET | |
 | **Connecteur femelle 2x4** | 1 | J1 | |
-| **Résistance 10K** | 1 | R2 | ⚠️ |
 | **Résistance 1K** | 1 | R1 | ⚠️ |
+| **Résistance 10K** | 1 | R2 | ⚠️ |
 | **MOSFET BS170 ou 2N7000** | 1 | Q1 | ⚠️ |
 | **ESP01** | 1 | Dans le connecteur J1 | |
 | **Boitier plastique** | 1 | | |
@@ -27,7 +27,9 @@ Intégrer l'ensemble des composants sur la partie supérieure du PCB ModuleTIC (
 
 > ⚠️ **La résistance R3** n'est pas a monter (_En prévision d'un tirage Pullup sur l'entrée UART_).
 
-> ⚠️ **Choix des résistances**, ne pas se tromper sur l'intégration des résistances R1 et R2 (_Elles ne possèdent pas les mêmes valeurs_).
+> ⚠️ **Choix des résistances**, ne pas se tromper sur l'intégration des résistances R1 et R2 (_Elles ne possèdent pas les mêmes valeurs_), veillez à respecter leurs intégrations par le [code couleur des anneaux](https://www.andrea314.eu/pagine/46/image/webp/5bande-fr.webp) selon :
+>  * **R1 = 1K0** représenté par les couleurs : Marron / Noir / Noir / Marron / Marron.
+>  * **R2 = 10K** représenté par les couleurs : Marron / Noir / Noir / Rouge / Marron.
 
 > ⚠️ **Le MOSFET Q1** doit être monté :
 >  * **2N7000**, selon la sérigraphie,
@@ -36,7 +38,7 @@ Intégrer l'ensemble des composants sur la partie supérieure du PCB ModuleTIC (
 > Les 2 composants ne sont pas pin compatible, il est nécessaire de lire la référence au dos du composant.
 
 <picture>
-   <img src="https://github.com/user-attachments/assets/b8256b88-6af4-4771-9d37-7bc43e575cb0" alt="ModuleTIC without AC/DC"/>
+   <img src="https://github.com/user-attachments/assets/6ebaf83f-d167-49d5-ad96-af7a8e0598cf"/>
 </picture>
 
 ## Assemblage du boitier
@@ -50,7 +52,7 @@ Positionner le guide lumineux au travers du trou "Status LED".
 Puis intégrer le Module TIC à l'aide des vis dans le fond de la boite.
 
 <picture>
-   <img src="https://github.com/user-attachments/assets/f6c3b767-9e89-4c3f-935c-964590e60090" alt="Boitier"/>
+   <img src="https://github.com/user-attachments/assets/abfe6fad-7e93-4d1f-a9b0-23274a106b8b" alt="Boitier"/>
 </picture>
 
 ## Configuration et utilisation du Module TIC
